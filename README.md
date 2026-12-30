@@ -53,3 +53,6 @@
 # Сборка строковой библиотеки с проверочным файлом
 gcc -std=c17 -Wall -Wextra -Wpedantic -Wconversion -g Strings/exam_check.c Strings/str_exam_lib.c -o exam_check
 ./exam_check
+```
+
+*Кто хочет кинуть респект или побить - 4 общага, 1401а*
